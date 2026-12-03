@@ -21,6 +21,7 @@
       name: form.elements.name.value.trim(),
       email: form.elements.email.value.trim(),
       message: form.elements.message.value.trim(),
+      consent: form.elements.consent.checked,
       website: form.elements.website.value
     };
 

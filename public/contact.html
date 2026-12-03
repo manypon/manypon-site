@@ -73,14 +73,14 @@
 
         <div class="contact-form__row">
           <div class="field">
-            <label class="visually-hidden" for="cf-name">Your name</label>
+            <label class="visually-hidden" for="cf-name">Your nickname (optional)</label>
             <img src="assets/icons/user.svg" alt="">
-            <input id="cf-name" name="name" type="text" placeholder="Your name" autocomplete="name" maxlength="80" required>
+            <input id="cf-name" name="name" type="text" placeholder="Your nickname (optional)" autocomplete="nickname" maxlength="80">
           </div>
           <div class="field">
-            <label class="visually-hidden" for="cf-email">Your email</label>
+            <label class="visually-hidden" for="cf-email">Your email (optional)</label>
             <img src="assets/icons/mail.svg" alt="">
-            <input id="cf-email" name="email" type="email" placeholder="Your email" autocomplete="email" maxlength="120" required>
+            <input id="cf-email" name="email" type="email" placeholder="Your email (optional)" autocomplete="email" maxlength="120">
           </div>
         </div>
         <div class="field field--area">
@@ -88,6 +88,10 @@
           <img src="assets/icons/message.svg" alt="">
           <textarea id="cf-message" name="message" rows="5" placeholder="Your message..." minlength="5" maxlength="3000" required></textarea>
         </div>
+        <label class="consent" for="cf-consent">
+          <input id="cf-consent" name="consent" type="checkbox" required>
+          <span>I consent to the processing of my personal data as described in the <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a>.</span>
+        </label>
         <div class="visually-hidden" aria-hidden="true">
           <label for="cf-website">Leave this field empty</label>
           <input id="cf-website" name="website" type="text" tabindex="-1" autocomplete="off">
