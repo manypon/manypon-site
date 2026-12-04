@@ -13,7 +13,6 @@
   <script src="js/core/nav.js" defer></script>
   <script src="js/core/reveal.js" defer></script>
   <script src="js/core/parallax.js" defer></script>
-  <script src="js/pages/contact-form.js" defer></script>
 </head>
 <body>
   <div class="backdrop" aria-hidden="true"><div class="backdrop__img"></div></div>
@@ -46,7 +45,7 @@
         <span class="chip" data-enter style="--i:0">Contact me</span>
         <h1 id="contact-title" data-enter style="--i:1">Get in <span class="accent">touch</span></h1>
         <p class="contact__sub" data-enter style="--i:2">Let’s create something amazing together.</p>
-        <p class="lead" data-enter style="--i:3">Have a project in mind, a collaboration idea, or just want to say hi? I’d love to hear from you.</p>
+        <p class="lead" data-enter style="--i:3">Have a project in mind, a collaboration idea, or just want to say hi? Write me in any of these places.</p>
         <div class="contact__rule" data-enter style="--i:4" aria-hidden="true"></div>
         <ul class="contact__links" data-enter style="--i:5">
           <li>
@@ -63,54 +62,30 @@
               <span class="contact-link__go"><img class="icon-arrow" src="assets/icons/arrow-up-right.svg" alt=""></span>
             </a>
           </li>
+          <li>
+            <a class="contact-link glass" href="https://discord.com/users/1564612539277508698" target="_blank" rel="noopener noreferrer">
+              <span class="contact-link__icon"><img src="assets/icons/discord.svg" alt=""></span>
+              <span class="contact-link__text"><strong>Discord</strong><span>lorenzoveloce</span></span>
+              <span class="contact-link__go"><img class="icon-arrow" src="assets/icons/arrow-up-right.svg" alt=""></span>
+            </a>
+          </li>
+          <li>
+            <a class="contact-link glass" href="https://vk.com/manypon" target="_blank" rel="noopener noreferrer">
+              <span class="contact-link__icon"><img src="assets/icons/vk.svg" alt=""></span>
+              <span class="contact-link__text"><strong>VK</strong><span>vk.com/manypon</span></span>
+              <span class="contact-link__go"><img class="icon-arrow" src="assets/icons/arrow-up-right.svg" alt=""></span>
+            </a>
+          </li>
         </ul>
       </div>
 
-      <form class="contact-form glass" id="contact-form" action="/api/contact" method="post" novalidate data-enter style="--i:4">
-        <span class="chip">Send a message</span>
-        <h2>Drop me a <span class="accent">message!</span></h2>
-        <p class="contact-form__sub">I’ll reply as soon as possible.</p>
-
-        <div class="contact-form__row">
-          <div class="field">
-            <label class="visually-hidden" for="cf-name">Your nickname (optional)</label>
-            <img src="assets/icons/user.svg" alt="">
-            <input id="cf-name" name="name" type="text" placeholder="Your nickname (optional)" autocomplete="nickname" maxlength="80">
-          </div>
-          <div class="field">
-            <label class="visually-hidden" for="cf-email">Your email (optional)</label>
-            <img src="assets/icons/mail.svg" alt="">
-            <input id="cf-email" name="email" type="email" placeholder="Your email (optional)" autocomplete="email" maxlength="120">
-          </div>
-        </div>
-        <div class="field field--area">
-          <label class="visually-hidden" for="cf-message">Your message</label>
-          <img src="assets/icons/message.svg" alt="">
-          <textarea id="cf-message" name="message" rows="5" placeholder="Your message..." minlength="5" maxlength="3000" required></textarea>
-        </div>
-        <label class="consent" for="cf-consent">
-          <input id="cf-consent" name="consent" type="checkbox" required>
-          <span>I consent to the processing of my personal data as described in the <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a>.</span>
-        </label>
-        <div class="visually-hidden" aria-hidden="true">
-          <label for="cf-website">Leave this field empty</label>
-          <input id="cf-website" name="website" type="text" tabindex="-1" autocomplete="off">
-        </div>
-
-        <button class="btn btn--primary contact-form__submit" type="submit">
-          <img src="assets/icons/send.svg" alt="">
-          <span data-submit-label>Send message</span>
-        </button>
-        <p class="contact-form__status" role="status" aria-live="polite" data-status></p>
-        <p class="contact-form__safe"><img src="assets/icons/shield.svg" alt="">Your information is safe with me.</p>
-      </form>
     </section>
   </main>
 
   <footer class="footer">
     <div class="container">
       <span>© 2026 manypon</span>
-      <span><a href="privacy.html">Privacy Policy</a> · Built with vanilla HTML, CSS and JS</span>
+      <span>Built with vanilla HTML, CSS and JS</span>
     </div>
   </footer>
 </body>

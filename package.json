@@ -3,12 +3,10 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "engines": { "node": ">=20" },
-  "scripts": {
-    "set-password": "node scripts/set-password.js",
-    "dev": "vercel dev"
+  "engines": {
+    "node": ">=20"
   },
-  "dependencies": {
-    "@vercel/blob": "^2.9.0"
+  "scripts": {
+    "dev": "vercel dev"
   }
 }
